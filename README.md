@@ -36,9 +36,9 @@ As an independent creator interested in the social impact of AI, I’m building 
 Feedback and suggestions are welcome.
 
 ## License
-This project is intended to be openly usable. A formal license (likely MIT or Creative Commons) will be added soon.
+This project is released under the [MIT License](LICENSE).
 
 ---
 
-**Created by**: [@ronin01123](https://x.com/ronin01123)  
+**Created by**: @m1ck0-dev (https://x.com/m1ck0-dev)  
 **Focus**: Practical AI governance & safety toolkits for independent creators and small teams
